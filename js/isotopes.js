@@ -4,7 +4,7 @@
  * Half-lives are the ENSDF adopted (evaluated) values, as published by the
  * National Nuclear Data Center (NNDC, https://www.nndc.bnl.gov/nudat3/, the
  * "Adopted Levels" dataset of each nuclide). Last checked against NNDC on
- * 2026-11-13; re-check with `npm run verify-isotopes`.
+ * 2026-11-13 (Co-57: 2026-12-23); re-check with `npm run verify-isotopes`.
  *
  *   halfLifeSec  the value used in calculations (years are Julian, 365.25 d, as at NNDC)
  *   ensdf        the evaluated value with its uncertainty, as NNDC lists it
@@ -37,6 +37,7 @@
         { symbol: 'Y-90',    name: 'Yttrium-90 (Y-90)',         halfLifeSec: 230580,      ensdf: '64.05 ± 0.05 h',        reference: 'Nucl. Data Sheets 165, 1 (2020)' },
         { symbol: 'IN-111',  name: 'Indium-111 (In-111)',       halfLifeSec: 242326.08,   ensdf: '2.8047 ± 0.0004 d',     reference: 'Nucl. Data Sheets 110, 1239 (2009)' },
         { symbol: 'RA-223',  name: 'Radium-223 (Ra-223)',       halfLifeSec: 987552,      ensdf: '11.43 ± 0.05 d',        reference: 'Nucl. Data Sheets 93, 846 (2001)' },
+        { symbol: 'CO-57',   name: 'Cobalt-57 (Co-57)',         halfLifeSec: 23478336,    ensdf: '271.74 ± 0.06 d',       reference: 'Nucl. Data Sheets 85, 415 (1998)' },
         { symbol: 'CO-60',   name: 'Cobalt-60 (Co-60)',         halfLifeSec: 166344192,   ensdf: '1925.28 ± 0.14 d',      reference: 'Nucl. Data Sheets 114, 1849 (2013)' },
         { symbol: 'TL-201',  name: 'Thallium-201 (Tl-201)',     halfLifeSec: 262828.8,    ensdf: '3.0420 ± 0.0016 d',     reference: 'Nucl. Data Sheets 187, 355 (2023)' },
         { symbol: 'GA-67',   name: 'Gallium-67 (Ga-67)',        halfLifeSec: 281810.88,   ensdf: '3.2617 ± 0.0005 d',     reference: 'Nucl. Data Sheets 106, 159 (2005)' },
