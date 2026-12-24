@@ -153,7 +153,7 @@ The half-life values used in this calculator are the ENSDF adopted (evaluated) v
 
 When an isotope is selected, the calculator links to that page (e.g. [Tc-99m](https://www.nndc.bnl.gov/nudat3/getdataset.jsp?nucleus=99Tc&unc=NDS)).
 
-The table was last checked against NNDC on 2026-11-13 (all 41 values matched); Co-57 was added from NNDC on 2026-12-23. To re-check it after new evaluations are published (needs network access to www.nndc.bnl.gov):
+The table was last checked against NNDC on 2026-12-24 (all 42 values match). To re-check it after new evaluations are published (needs network access to www.nndc.bnl.gov):
 
 ```bash
 npm run verify-isotopes
