@@ -4,7 +4,7 @@
  * Half-lives are the ENSDF adopted (evaluated) values, as published by the
  * National Nuclear Data Center (NNDC, https://www.nndc.bnl.gov/nudat3/, the
  * "Adopted Levels" dataset of each nuclide). Last checked against NNDC on
- * 2026-11-13 (Co-57: 2026-12-23); re-check with `npm run verify-isotopes`.
+ * 2026-12-24; re-check with `npm run verify-isotopes`.
  *
  *   halfLifeSec  the value used in calculations (years are Julian, 365.25 d, as at NNDC)
  *   ensdf        the evaluated value with its uncertainty, as NNDC lists it
@@ -57,7 +57,7 @@
         { symbol: 'RE-186',  name: 'Rhenium-186 (Re-186)',      halfLifeSec: 321278.4,    ensdf: '3.7185 ± 0.0005 d',     reference: 'Nucl. Data Sheets 183, 1 (2022)' },
         { symbol: 'P-32',    name: 'Phosphorus-32 (P-32)',      halfLifeSec: 1232582.4,   ensdf: '14.266 ± 0.004 d',      reference: 'Nucl. Data Sheets 201, 1 (2025)' },
         { symbol: 'AC-225',  name: 'Actinium-225 (Ac-225)',     halfLifeSec: 857088,      ensdf: '9.920 ± 0.003 d',       reference: 'ENSDF (evaluation cut-off Oct 2019)' },
-        { symbol: 'HO-166',  name: 'Holmium-166 (Ho-166)',      halfLifeSec: 96566.4,     ensdf: '26.824 ± 0.012 h',      reference: 'Nucl. Data Sheets 109, 1103 (2008)' },
+        { symbol: 'HO-166',  name: 'Holmium-166 (Ho-166)',      halfLifeSec: 96498,       ensdf: '26.805 ± 0.018 h',      reference: 'Nucl. Data Sheets 213, 1 (2026)' },
         { symbol: 'AT-211',  name: 'Astatine-211 (At-211)',     halfLifeSec: 25970.4,     ensdf: '7.214 ± 0.007 h',       reference: 'Nucl. Data Sheets 114, 661 (2013)' },
         { symbol: 'CU-67',   name: 'Copper-67 (Cu-67)',         halfLifeSec: 222588,      ensdf: '61.83 ± 0.12 h',        reference: 'Nucl. Data Sheets 106, 159 (2005)' },
         { symbol: 'BI-213',  name: 'Bismuth-213 (Bi-213)',      halfLifeSec: 2735.4,      ensdf: '45.59 ± 0.06 min',      reference: 'Nucl. Data Sheets 181, 475 (2022)' },
